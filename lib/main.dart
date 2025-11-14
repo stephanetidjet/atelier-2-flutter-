@@ -52,7 +52,7 @@ class MainApp extends StatelessWidget {
                   Text(
                     "Superposé !",
                     style: TextStyle(
-                      fontSize: 45,
+                      fontSize: 19,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
