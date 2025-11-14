@@ -9,10 +9,10 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return  MaterialApp(
+    return MaterialApp(
       home: Scaffold(
         body: Center(
-                   child: Column(
+          child: Column(
             children: [
               Text('Hello World!'),
               Text('Deuxième texte'),
@@ -24,18 +24,39 @@ class MainApp extends StatelessWidget {
                   borderRadius: BorderRadius.circular(24),
                 ),
                 child: Column(
-  children: [
-    Text(
-      'Boîte stylisée avec Container',
-      style: TextStyle(color: Colors.white, fontSize: 18),
-    ),
-    Text(
-      'Deuxième texte ajouté',
-      style: TextStyle(color: Colors.white, fontSize: 16),
-    ),
-  ],
-),
-
+                  children: [
+                    Text(
+                      'Boîte stylisée avec Container',
+                      style: TextStyle(color: Colors.white, fontSize: 18),
+                    ),
+                    Text(
+                      'Deuxième texte ajouté',
+                      style: TextStyle(color: Colors.white, fontSize: 16),
+                    ),
+                  ],
+                ),
+              ),
+              Stack(
+                alignment: Alignment.topRight,
+                children: [
+                  Container(
+                    width: 200,
+                    height: 200,
+                    color: Colors.blueAccent,
+                  ),
+                  Icon(
+                    Icons.star,
+                    size: 100,
+                    color: Colors.amber,
+                  ),
+                  Text(
+                    "Superposé !",
+                    style: TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ],
               ),
             ],
           ),
