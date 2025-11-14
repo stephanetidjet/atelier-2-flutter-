@@ -17,8 +17,8 @@ class MainApp extends StatelessWidget {
               Text('Hello World!'),
               Text('Deuxième texte'),
               Container(
-                margin: EdgeInsets.all(20),
-                padding: EdgeInsets.all(16),
+                margin: EdgeInsets.all(30),
+                padding: EdgeInsets.all(30),
                 decoration: BoxDecoration(
                   color: Colors.green,
                   borderRadius: BorderRadius.circular(24),
@@ -27,11 +27,11 @@ class MainApp extends StatelessWidget {
                   children: [
                     Text(
                       'Boîte stylisée avec Container',
-                      style: TextStyle(color: Colors.white, fontSize: 18),
+                      style: TextStyle(color: Colors.white, fontSize: 22),
                     ),
                     Text(
                       'Deuxième texte ajouté',
-                      style: TextStyle(color: Colors.white, fontSize: 16),
+                      style: TextStyle(color: Colors.white, fontSize: 19),
                     ),
                   ],
                 ),
@@ -52,7 +52,7 @@ class MainApp extends StatelessWidget {
                   Text(
                     "Superposé !",
                     style: TextStyle(
-                      fontSize: 20,
+                      fontSize: 45,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
@@ -72,7 +72,7 @@ class MainApp extends StatelessWidget {
   Column(mainAxisAlignment: MainAxisAlignment.center,
   crossAxisAlignment: CrossAxisAlignment.center,
   children: [
-    Text('Titre principal', style: TextStyle(fontSize: 22)),
+    Text('Titre principal', style: TextStyle(fontSize: 45)),
     SizedBox(height: 20),
     Text('Sous-titre ou description'),
     Icon(Icons.thumb_up, color:Colors.green, size: 40),
